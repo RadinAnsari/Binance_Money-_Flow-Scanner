@@ -359,7 +359,7 @@ const REFRESH_MS = 30_000;
 # Project Structure
 
 ```text
-binance-money-flow/
+Binance_Money-_Flow-Scanner/
 │
 ├── index.js
 ├── package.json
