@@ -229,7 +229,7 @@ No Binance API key is required for the public endpoints used by this project.
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/RadinAnsari/Binance_Money-_Flow-Scanner.git
 ```
 
 Enter the project directory:
